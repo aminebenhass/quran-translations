@@ -1,42 +1,282 @@
 [
-  { "id": 1, "name": "Quran Recitations with Translation - German", "relative_path": "https://en.islamway.net/collection/14149/quran-recitations-with-translation-german", "language": "german" },
-  { "id": 2, "name": "Quran Recitations with Translation - Albanian", "relative_path": "https://en.islamway.net/collection/14036/quran-recitations-with-translation-albanian", "language": "albanian" },
-  { "id": 3, "name": "Quran Recitations with Translation - Urdu", "relative_path": "https://en.islamway.net/collection/14146/quran-recitations-with-translation-urdu", "language": "urdu" },
-  { "id": 4, "name": "Quran Recitations with Translation - Vietnamese", "relative_path": "https://en.islamway.net/collection/14008/quran-recitations-with-translation-vietnamese", "language": "vietnamese" },
-  { "id": 5, "name": "Quran Recitations with Translation - Malayalam", "relative_path": "https://en.islamway.net/collection/14002/quran-recitations-with-translation-malayalam", "language": "malayalam" },
-  { "id": 6, "name": "Quran Recitations with Translation - Russian", "relative_path": "https://en.islamway.net/collection/13996/quran-recitations-with-translation-russian", "language": "russian" },
-  { "id": 7, "name": "Quran Recitations with Translation - Kashmiri", "relative_path": "https://en.islamway.net/collection/13888/quran-recitations-with-translation-kashmiri", "language": "kashmiri" },
-  { "id": 8, "name": "Quran Recitations with Translation - Chinese", "relative_path": "https://en.islamway.net/collection/13571/quran-recitations-with-translation-chinese", "language": "chinese" },
-  { "id": 9, "name": "Quran Recitations with Translation - French", "relative_path": "https://en.islamway.net/collection/13250/quran-recitations-with-translation-french", "language": "french" },
-  { "id": 10, "name": "Quran Recitations with Translation - Chinese", "relative_path": "https://en.islamway.net/collection/12955/quran-recitations-with-translation-chinese", "language": "chinese" },
-  { "id": 11, "name": "Quran Recitations with Translation - Indonesian", "relative_path": "https://en.islamway.net/collection/12952/quran-recitations-with-translation-indonesian", "language": "indonesian" },
-  { "id": 12, "name": "Quran Recitations with Translation - German", "relative_path": "https://en.islamway.net/collection/12949/quran-recitations-with-translation-german", "language": "german" },
-  { "id": 13, "name": "Quran Recitations with Translation - French", "relative_path": "https://en.islamway.net/collection/12940/quran-recitations-with-translation-french", "language": "french" },
-  { "id": 14, "name": "Quran Recitations with Translation - French", "relative_path": "https://en.islamway.net/collection/12937/quran-recitations-with-translation-french", "language": "french" },
-  { "id": 15, "name": "Quran Recitations with Translation - Portuguese", "relative_path": "https://en.islamway.net/collection/12901/quran-recitations-with-translation-portuguese", "language": "portuguese" },
-  { "id": 16, "name": "Quran Recitations with Translation - Tagalog", "relative_path": "https://en.islamway.net/collection/12883/quran-recitations-with-translation-tagalog", "language": "tagalog" },
-  { "id": 17, "name": "Quran Recitations with Translation - Tagalog", "relative_path": "https://en.islamway.net/collection/12892/quran-recitations-with-translation-tagalog", "language": "tagalog" },
-  { "id": 18, "name": "Quran Recitations with Translation - Tagalog", "relative_path": "https://en.islamway.net/collection/12889/quran-recitations-with-translation-tagalog", "language": "tagalog" },
-  { "id": 19, "name": "Quran Recitations with Translation - Tagalog", "relative_path": "https://en.islamway.net/collection/12886/quran-recitations-with-translation-tagalog", "language": "tagalog" },
-  { "id": 20, "name": "Quran Recitations with Translation - Indonesian", "relative_path": "https://en.islamway.net/collection/12646/quran-recitations-with-translation-indonesian", "language": "indonesian" },
-  { "id": 21, "name": "Quran Recitations with Translation - Malayalam", "relative_path": "https://en.islamway.net/collection/10939/quran-recitations-with-translation-malayalam", "language": "malayalam" },
-  { "id": 22, "name": "Quran Recitations with Translation - Bosnian", "relative_path": "https://en.islamway.net/collection/10825/quran-recitations-with-translation-bosnian", "language": "bosnian" },
-  { "id": 23, "name": "Quran Recitations with Translation - Uyghur", "relative_path": "https://en.islamway.net/collection/10763/quran-recitations-with-translation-uyghur", "language": "uyghur" },
-  { "id": 24, "name": "Quran Recitations with Translation - Telugu", "relative_path": "https://en.islamway.net/collection/10753/quran-recitations-with-translation-telugu", "language": "telugu" },
-  { "id": 25, "name": "Quran Recitations with Translation - Kurdish", "relative_path": "https://en.islamway.net/collection/10652/quran-recitations-with-translation-kurdish", "language": "kurdish" },
-  { "id": 26, "name": "Quran Recitations with Translation - English", "relative_path": "https://en.islamway.net/collection/10642/quran-recitations-with-translation-english", "language": "english" },
-  { "id": 27, "name": "Quran Recitations with Translation - Urdu", "relative_path": "https://en.islamway.net/collection/10625/quran-recitations-with-translation-urdu", "language": "urdu" },
-  { "id": 28, "name": "Quran Recitations with Translation - Portuguese", "relative_path": "https://en.islamway.net/collection/8174/quran-recitations-with-translation-portuguese", "language": "portuguese" },
-  { "id": 29, "name": "Quran Recitations with Translation - English", "relative_path": "https://en.islamway.net/collection/641/quran-recitations-with-translation-english", "language": "english" },
-  { "id": 30, "name": "Quran Recitations with Translation - Urdu", "relative_path": "https://en.islamway.net/collection/10549/quran-recitations-with-translation-urdu", "language": "urdu" },
-  { "id": 31, "name": "Quran Recitations with Translation - English", "relative_path": "https://en.islamway.net/collection/10387/quran-recitations-with-translation-english", "language": "english" },
-  { "id": 32, "name": "Quran Recitations with Translation - Urdu", "relative_path": "https://en.islamway.net/collection/10373/quran-recitations-with-translation-urdu", "language": "urdu" },
-  { "id": 33, "name": "Quran Recitations with Translation - Portuguese", "relative_path": "https://en.islamway.net/collection/8247/quran-recitations-with-translation-portuguese", "language": "portuguese" },
-  { "id": 34, "name": "Quran Recitations with Translation - Portuguese", "relative_path": "https://en.islamway.net/collection/8174/quran-recitations-with-translation-portuguese", "language": "portuguese" },
-  { "id": 35, "name": "Quran Recitations with Translation - French", "relative_path": "https://en.islamway.net/collection/8091/quran-recitations-with-translation-french", "language": "french" },
-  { "id": 36, "name": "Quran Recitations with Translation - Turkish", "relative_path": "https://en.islamway.net/collection/784/quran-recitations-with-translation-turkish", "language": "turkish" },
-  { "id": 37, "name": "Quran Recitations with Translation - English", "relative_path": "https://en.islamway.net/collection/656/quran-recitations-with-translation-english", "language": "english" },
-  { "id": 38, "name": "Quran Recitations with Translation - Spanish", "relative_path": "https://en.islamway.net/collection/653/quran-recitations-with-translation-spanish", "language": "spanish" },
-  { "id": 39, "name": "Quran Recitations with Translation - English", "relative_path": "https://en.islamway.net/collection/641/quran-recitations-with-translation-english", "language": "english" },
-  { "id": 40, "name": "Quran Recitations with Translation - English", "relative_path": "https://en.islamway.net/collection/206/quran-recitations-with-translation-english", "language": "english" }
+  {
+    "id": 1,
+    "name": "AbdulBaset AbdulSamad with Naeem Sultan [German Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/14149/quran-recitations-with-translation-german",
+    "language": "german"
+  },
+  {
+    "id": 2,
+    "name": "Mishari Rashid Al-Afasy with Saabit [Albanian Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/14036/quran-recitations-with-translation-albanian",
+    "language": "albanian"
+  },
+  {
+    "id": 3,
+    "name": "Sudais and Shuraim [Urdu Translation]",
+    "reciter": "sudais",
+    "relative_path": "https://en.islamway.net/collection/14146/quran-recitations-with-translation-urdu",
+    "language": "urdu"
+  },
+  {
+    "id": 4,
+    "name": "Mishari Rashid Al-Afasy [Vietnamese Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/14008/quran-recitations-with-translation-vietnamese",
+    "language": "vietnamese"
+  },
+  {
+    "id": 5,
+    "name": "Abdullah Basfar [Malayalam Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/14002/quran-recitations-with-translation-malayalam",
+    "language": "malayalam"
+  },
+  {
+    "id": 6,
+    "name": "Muhammad Ayyub [Russian Translation]",
+    "reciter": "ayyub",
+    "relative_path": "https://en.islamway.net/collection/13996/quran-recitations-with-translation-russian",
+    "language": "russian"
+  },
+  {
+    "id": 7,
+    "name": "AbdulBaset AbdulSamad [Kashmiri Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/13888/quran-recitations-with-translation-kashmiri",
+    "language": "kashmiri"
+  },
+  {
+    "id": 8,
+    "name": "Mishari Rashid Al-Afasy [Chinese Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/13571/quran-recitations-with-translation-chinese",
+    "language": "chinese"
+  },
+  {
+    "id": 9,
+    "name": "Maher Al-Mueaqly [French Translation]",
+    "reciter": "maher",
+    "relative_path": "https://en.islamway.net/collection/13250/quran-recitations-with-translation-french",
+    "language": "french"
+  },
+  {
+    "id": 10,
+    "name": "Mishari Rashid Al-Afasy [Chinese Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/12955/quran-recitations-with-translation-chinese",
+    "language": "chinese"
+  },
+  {
+    "id": 11,
+    "name": "Saad Al-Ghamdi [Indonesian Translation]",
+    "reciter": "ghamdi",
+    "relative_path": "https://en.islamway.net/collection/12952/quran-recitations-with-translation-indonesian",
+    "language": "indonesian"
+  },
+  {
+    "id": 12,
+    "name": "AbdulBaset AbdulSamad [German Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/12949/quran-recitations-with-translation-german",
+    "language": "german"
+  },
+  {
+    "id": 13,
+    "name": "Mishari Rashid Al-Afasy [French Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/12940/quran-recitations-with-translation-french",
+    "language": "french"
+  },
+  {
+    "id": 14,
+    "name": "Maher Al-Mueaqly [French Translation]",
+    "reciter": "maher",
+    "relative_path": "https://en.islamway.net/collection/12937/quran-recitations-with-translation-french",
+    "language": "french"
+  },
+  {
+    "id": 15,
+    "name": "AbdulBaset AbdulSamad [Portuguese Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/12901/quran-recitations-with-translation-portuguese",
+    "language": "portuguese"
+  },
+  {
+    "id": 16,
+    "name": "Mishari Rashid Al-Afasy [Tagalog Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/12883/quran-recitations-with-translation-tagalog",
+    "language": "tagalog"
+  },
+  {
+    "id": 17,
+    "name": "Saad Al-Ghamdi [Tagalog Translation]",
+    "reciter": "ghamdi",
+    "relative_path": "https://en.islamway.net/collection/12892/quran-recitations-with-translation-tagalog",
+    "language": "tagalog"
+  },
+  {
+    "id": 18,
+    "name": "Maher Al-Mueaqly [Tagalog Translation]",
+    "reciter": "maher",
+    "relative_path": "https://en.islamway.net/collection/12889/quran-recitations-with-translation-tagalog",
+    "language": "tagalog"
+  },
+  {
+    "id": 19,
+    "name": "Abdullah Basfar [Tagalog Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/12886/quran-recitations-with-translation-tagalog",
+    "language": "tagalog"
+  },
+  {
+    "id": 20,
+    "name": "Mishari Rashid Al-Afasy [Indonesian Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/12646/quran-recitations-with-translation-indonesian",
+    "language": "indonesian"
+  },
+  {
+    "id": 21,
+    "name": "Abdullah Basfar [Malayalam Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/10939/quran-recitations-with-translation-malayalam",
+    "language": "malayalam"
+  },
+  {
+    "id": 22,
+    "name": "Saad Al-Ghamdi [Bosnian Translation]",
+    "reciter": "ghamdi",
+    "relative_path": "https://en.islamway.net/collection/10825/quran-recitations-with-translation-bosnian",
+    "language": "bosnian"
+  },
+  {
+    "id": 23,
+    "name": "AbdulBaset AbdulSamad [Uyghur Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/10763/quran-recitations-with-translation-uyghur",
+    "language": "uyghur"
+  },
+  {
+    "id": 24,
+    "name": "Mishari Rashid Al-Afasy [Telugu Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/10753/quran-recitations-with-translation-telugu",
+    "language": "telugu"
+  },
+  {
+    "id": 25,
+    "name": "AbdulBaset AbdulSamad [Kurdish Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/10652/quran-recitations-with-translation-kurdish",
+    "language": "kurdish"
+  },
+  {
+    "id": 26,
+    "name": "Abdullah Basfar [English Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/10642/quran-recitations-with-translation-english",
+    "language": "english"
+  },
+  {
+    "id": 27,
+    "name": "Sudais and Shuraim [Urdu Translation]",
+    "reciter": "sudais",
+    "relative_path": "https://en.islamway.net/collection/10625/quran-recitations-with-translation-urdu",
+    "language": "urdu"
+  },
+  {
+    "id": 28,
+    "name": "Mishari Rashid Al-Afasy [Portuguese Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/8174/quran-recitations-with-translation-portuguese",
+    "language": "portuguese"
+  },
+  {
+    "id": 29,
+    "name": "AbdulBaset AbdulSamad [English Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/641/quran-recitations-with-translation-english",
+    "language": "english"
+  },
+  {
+    "id": 30,
+    "name": "Sudais and Shuraim [Urdu Translation]",
+    "reciter": "sudais",
+    "relative_path": "https://en.islamway.net/collection/10549/quran-recitations-with-translation-urdu",
+    "language": "urdu"
+  },
+  {
+    "id": 31,
+    "name": "Mishari Rashid Al-Afasy [English Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/10387/quran-recitations-with-translation-english",
+    "language": "english"
+  },
+  {
+    "id": 32,
+    "name": "Abdullah Basfar [Urdu Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/10373/quran-recitations-with-translation-urdu",
+    "language": "urdu"
+  },
+  {
+    "id": 33,
+    "name": "Saad Al-Ghamdi [Portuguese Translation]",
+    "reciter": "ghamdi",
+    "relative_path": "https://en.islamway.net/collection/8247/quran-recitations-with-translation-portuguese",
+    "language": "portuguese"
+  },
+  {
+    "id": 34,
+    "name": "AbdulBaset AbdulSamad [Portuguese Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/8174/quran-recitations-with-translation-portuguese",
+    "language": "portuguese"
+  },
+  {
+    "id": 35,
+    "name": "Mishari Rashid Al-Afasy [French Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/8091/quran-recitations-with-translation-french",
+    "language": "french"
+  },
+  {
+    "id": 36,
+    "name": "Abdullah Basfar [Turkish Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/784/quran-recitations-with-translation-turkish",
+    "language": "turkish"
+  },
+  {
+    "id": 37,
+    "name": "Sudais and Shuraim [English Translation]",
+    "reciter": "sudais",
+    "relative_path": "https://en.islamway.net/collection/656/quran-recitations-with-translation-english",
+    "language": "english"
+  },
+  {
+    "id": 38,
+    "name": "Mishari Rashid Al-Afasy [Spanish Translation]",
+    "reciter": "mishari",
+    "relative_path": "https://en.islamway.net/collection/653/quran-recitations-with-translation-spanish",
+    "language": "spanish"
+  },
+  {
+    "id": 39,
+    "name": "AbdulBaset AbdulSamad [English Translation]",
+    "reciter": "abdulbaset",
+    "relative_path": "https://en.islamway.net/collection/641/quran-recitations-with-translation-english",
+    "language": "english"
+  },
+  {
+    "id": 40,
+    "name": "Abdullah Basfar [English Translation]",
+    "reciter": "basfar",
+    "relative_path": "https://en.islamway.net/collection/206/quran-recitations-with-translation-english",
+    "language": "english"
+  }
 ]
